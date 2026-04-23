@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fantasy-bg: #f8f9fa;
+  --color-fantasy-primary: #6b21a8; /* purple-800 */
+  --color-fantasy-secondary: #065f46; /* emerald-800 */
+  --color-fantasy-accent: #d97706; /* amber-600 */
+}
+
+body {
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-fantasy-bg);
+  color: #333;
+}
+
+/* Animations */
+.cursor {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
